@@ -1,0 +1,14 @@
+[
+  {
+    "owner": "microsoft",
+    "repo": "vscode"
+  },
+  {
+    "owner": "tensorflow",
+    "repo": "tensorflow"
+  },
+  {
+    "owner": "vercel",
+    "repo": "next.js"
+  }
+]
